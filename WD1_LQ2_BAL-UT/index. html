@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Feed Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <header>
+    <div class="navbar">
+      
+      <div class="navbar-left">
+      <span class="appname">Facebook</span>
+      </div>
+
+      
+      <div class="nav-center">
+        <a href="#">Home</a>
+        <a href="#">Chats</a>
+        <a href="#">Marketplace</a>
+      </div>
+
+      
+      <div class="nav-right">
+        <div class="dropdown">
+          <button class="dropbtn">⚙️ Settings</button>
+          <div class="dropdown-content">
+            <a href="#">Profile</a>
+            <a href="#">Log out</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  
+  <main class="container">
+    
+    <section class="feed">
+      
+      <div class="post-card1">
+        <div class="post-header">
+          <img src="src/f1d56796-0ee0-44a7-a66e-723f57981d77.jpg" alt="Profile Picture">
+          <strong>Joshua Macabangon</strong>
+          <span>• 1 hr ago</span>
+          <div class="post-info">
+          </div>
+        </div>
+
+        <div class="post-content">
+          <p class="caption">Describe yourself</p></p>
+          <img src="src/Mherly.jpg" alt="Post Image">
+        </div>
+
+        <div class="post-actions">
+          <button>👍 Like</button>
+          <button>💬 Comment</button>
+          <button>🔄 Share</button>
+        </div>
+      </div>
+
+  
+      <div class="post-card2">
+        <div class="post-header">
+          <img src="src/89565599-ff46-4479-b7d5-aa4502a2de8a.jpg" alt="Profile Picture">
+          <strong>Jake Matienzo</strong>
+          <span>• 26 mins ago</span>
+          <div class="post-info">
+            
+          </div>
+        </div>
+
+        <div class="post-content">
+          <p class="caption">
+           “No one can beat's me.</p>
+          <img src="src/Jewel.jpg" alt="Post Image">
+        </div>
+
+        <div class="post-actions">
+          <button>👍 Like</button>
+          <button>💬 Comment</button>
+          <button>🔄 Share</button>
+        </div>
+      </div>
+
+
+      <div class="post-card3">
+        <div class="post-header">
+          <img src="src/d84c2ad0-8232-481f-beb4-e24a109a2ec8.jpg" alt="Profile Picture">
+          <strong>Lander Galimba</strong>
+          <span>• 10 hrs ago</span>
+          <div class="post-info">
+          </div>
+        </div>
+
+        <div class="post-content">
+          <p class="caption">“This is me.”</p>
+          <img src="src/Jetro.jpg" alt="Post Image">
+        </div>
+
+        <div class="post-actions">
+          <button>👍 Like</button>
+          <button>💬 Comment</button>
+          <button>🔄 Share</button>
+        </div>
+      </div>
+
+
+      <div class="post-card2">
+        <div class="post-header">
+          <img src="src/5617cc53-fb08-4a4f-aabf-06cd424b4424.jpg" alt="Profile Picture">
+          <strong>Jared Lania</strong>
+          <span>• 11 mins ago</span>
+          <div class="post-info">
+          </div>
+        </div>
+
+        <div class="post-content">
+          <p class="caption">“God is everything.”</p>
+          <img src="src/Jewel.jpg" alt="Post Image">
+        </div>
+
+        <div class="post-actions">
+          <button>👍 Like</button>
+          <button>💬 Comment</button>
+          <button>🔄 Share</button>
+        </div>
+      </div>
+
+
+      <div class="post-card2">
+        <div class="post-header">
+          <img src="src/044bc451-5a0e-4bb6-b630-acea7e73ad54.jpg" alt="Profile Picture">
+          <strong>Dale Batao-ey</strong>
+          <span>• 18 hrs ago</span>
+          <div class="post-info">
+          </div>
+        </div>
+
+        <div class="post-content">
+          <p class="caption">“I am unique.”</p>
+          <img src="src/Jake.jpg" alt="Post Image">
+        </div>
+
+        <div class="post-actions">
+          <button>👍 Like</button>
+          <button>💬 Comment</button>
+          <button>🔄 Share</button>
+        </div>
+      </div>
+      
+    
+    </section>
+
+    
+    <aside>
+      <section class="profile">
+        <img src="SRC/5617cc53-fb08-4a4f-aabf-06cd424b4424.jpg" alt="Profile Photo">
+        <h3>Jetro Galleta Bal-ut</h3>
+        <p>@jbal_utt</p></p>
+        <p>📍 Arangin, Sta.luia Ilocos Sur</p>
+        <p>🎂 July 23, 2004</p>
+        <p>📅 joined apr.20,2020</p>
+      </section>
+
+      <section class="friends">
+        <h3>Friends</h3>
+        <ul>
+          <li>
+            <img src="SRC/1f6d0679-42cd-4224-b064-4e0594b99c40.jpg" alt="profile">
+            <span class="Name">Steve Lasan</span>
+            <span class="username">@Stvn</span>
+            <button class="btn add">+</button>
+
+          <li>
+            <img src="SRC/5617cc53-fb08-4a4f-aabf-06cd424b4424.jpg" alt="profile">
+            <span class="Name">Jared Lania</span>
+            <span class="username">@jaja</span>
+            <button class="btn add">+</button>
+
+          <li>
+            <img src="SRC/f1d56796-0ee0-44a7-a66e-723f57981d77.jpg" alt="profile">
+            <span class="Name">Joshua Macabangon</span>
+            <span class="username">@josh</span>
+            <button class="btn add">+</button>
+
+          <li>
+            <img src="SRC/89565599-ff46-4479-b7d5-aa4502a2de8a.jpg" alt="profile">
+            <span class="Name">Jerwin Piralta</span>
+            <span class="username">@Swinwin</span>
+            <button class="btn add">+</button>
+
+          <li>
+            <img src="SRC/89565599-ff46-4479-b7d5-aa4502a2de8a.jpg" alt="profile">
+            <span class="Name">Jake Mateinzo</span>
+            <span class="username">@jake</span>
+            <button class="btn add">+</button>
+          
+          
+        </ul>
+      </section>
+    </aside>
+  </main>
+
+  <footer>
+    <p>Developer: Jetro Bal-ut</p>
+  </footer>
+
+</body>
+
+<style>
+body {
+font-family: Arial, sans-serif;
+background: black;
+color: blue;
+line-height: 1.4;
+}
+
+header {
+background: black;
+border-bottom: 1px solid #ddd;
+padding: 10px 20px;
+position: sticky;
+top: 0;
+z-index: 1000;
+}
+
+.navbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.navbar-left {
+display: flex;
+align-items: center;
+}
+
+.appname {
+font-size: 20px;
+font-weight: bold;
+color: skyblue;
+}
+
+.nav-center a {
+margin: 0 12px;
+text-decoration: none;
+color: lightcyan;
+font-weight: 500;
+}
+
+.nav-center a:hover {
+color: beige;
+}
+
+.nav-right {
+position: relative;
+}
+
+.dropbtn {
+background: none;
+border: none;
+font-size: 16px;
+cursor: pointer;
+}
+
+.dropdown-content {
+display: none;
+position: absolute;
+right: 0;
+background: black;
+border: 1px solid black;
+min-width: 120px;
+box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.dropdown-content a {
+display: block;
+padding: 8px 12px;
+text-decoration: none;
+color: white;
+}
+
+.dropdown-content a:hover {
+background: gray;
+}
+
+.dropdown:hover .dropdown-content {
+display: block;
+}
+
+.container {
+display: grid;
+grid-template-columns: 2fr 1fr;
+gap: 20px;
+max-width: 1100px;
+margin: 20px auto;
+padding: 0 15px;
+}
+
+.feed {
+display: flex;
+flex-direction: column;
+gap: 20px;
+}
+
+.post-card1, .post-card2, .post-card3 {
+background: #ffffff;
+border-radius: 8px;
+padding: 12px;
+box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.post-header {
+display: flex;
+align-items: center;
+gap: 10px;
+margin-bottom: 8px;
+}
+
+.post-header img {
+width: 40px;
+height: 40px;
+border-radius: 50%;
+object-fit: cover;
+}
+
+.post-header strong {
+font-size: 14px;
+}
+
+.post-header span {
+font-size: 12px;
+color: gray;
+margin-left: 5px;
+}
+
+.post-content .caption {
+margin-bottom: 8px;
+font-size: 14px;
+}
+
+.post-content img {
+width: 100%;
+max-height: 400px;
+object-fit: cover;
+border-radius: 6px;
+}
+
+.post-actions {
+display: flex;
+justify-content: space-around;
+margin-top: 8px;
+}
+
+.post-actions button {
+background: none;
+border: none;
+cursor: pointer;
+font-size: 14px;
+padding: 6px 10px;
+border-radius: 6px;
+transition: background 0.2s;
+}
+
+.post-actions button:hover {
+background: white;
+}
+
+aside {
+display: flex;
+flex-direction: column;
+gap: 20px;
+}
+
+.profile {
+background: whitesmoke;
+padding: 15px;
+border-radius: 8px;
+box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+text-align: center;
+}
+
+.profile img {
+width: 80px;
+height: 80px;
+border-radius: 50%;
+object-fit: cover;
+margin-bottom: 8px;
+}
+
+.profile h3 {
+font-size: 16px;
+margin-bottom: 4px;
+}
+
+.profile p {
+font-size: 13px;
+color: gray;
+margin: 2px 0;
+}
+
+.friends {
+background: white;
+padding: 12px;
+border-radius: 8px;
+box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.friends h3 {
+margin-bottom: 10px;
+font-size: 15px;
+}
+
+.friends ul {
+list-style: none;
+}
+
+.friends li {
+display: flex;
+align-items: center;
+gap: 8px;
+margin-bottom: 10px;
+}
+
+.friends img {
+width: 35px;
+height: 35px;
+border-radius: 50%;
+object-fit: cover;
+}
+
+.friends .Name {
+font-size: 14px;
+font-weight: 500;
+}
+
+.friends .username {
+font-size: 12px;
+color: gray;
+margin-left: auto;
+}
+
+.btn.add {
+background: blue;
+color: white;
+border: none;
+padding: 3px 8px;
+border-radius: 50%;
+font-size: 16px;
+cursor: pointer;
+margin-left: 6px;
+}
+
+.btn.add:hover {
+background: blue;
+}
+
+footer {
+text-align: center;
+padding: 12px;
+font-size: 13px;
+color: gray;
+margin-top: 20px;
+}
+</style>
+</html>
